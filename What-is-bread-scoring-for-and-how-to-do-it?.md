@@ -14,6 +14,7 @@ _Here you will find a brief guide to bread scoring, showing you the aim of scori
 - _Among the tools that you can use are_:
   - a regular kitchen knife
   - a razor blade
+  - a razor blade on a dedicated handle
 
 - _The most popular patterns are_:
   - 3 classic, deep, parallel cuts on top
