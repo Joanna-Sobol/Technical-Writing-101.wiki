@@ -22,3 +22,10 @@ Welcome to the Technical-Writing-101 wiki!
 
 [joannastereo@gmail.com](mailto:joannastereo@gmail.com)
 
+
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=OXoWuCh2k6Y"> 
+		<img src="https://img.youtube.com/vi/OXoWuCh2k6Y/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
