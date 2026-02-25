@@ -29,7 +29,7 @@ It, unsurprisingly so, differs widely from one bread type to another, based on o
 
 Belów you can find attached a video guide to scoring patterns, varying from the very basic one to those more sophisticated creations.
 
-If you kneed more guidance or you are unsure of the results, contact me!
+If you need more guidance or you are unsure of the results of your work, contact me via mail!
 
 
 [joannastereo@gmail.com](mailto:joannastereo@gmail.com)
