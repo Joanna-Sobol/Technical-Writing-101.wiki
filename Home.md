@@ -16,6 +16,8 @@ Here is my text.
 
 ## Preparation is the key!
 
+It differs widely from one bread type to another, based on main criterium: whether the bread is made with yeast or sourdough.
+
 ### The art of scoring
 
 
