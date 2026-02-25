@@ -17,9 +17,9 @@ _Here you will find a brief guide to bread scoring, showing you the aim of scori
   - a razor blade on a dedicated handle
 
 - _The most popular patterns are_:
-  - 3 classic, deep, parallel cuts on top
-  - shapes of different grains on top
-  - shapes of different leaves on top
+  - 3 classic, deep, parallel cuts
+  - shapes of different grains 
+  - shapes of different leaves  
   - braiding (for more advanced bread makers)
 
 ### Example
