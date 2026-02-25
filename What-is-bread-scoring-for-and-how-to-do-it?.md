@@ -6,16 +6,16 @@ _Here you will find a brief guide to bread scoring, showing you the aim of scori
 
 ### Detailed Overview
 
-- The aim of scoring is to:
+- _The aim of scoring is to_:
   - prevent bread from cracking uncontrollably
   - help with the even distribution bread rising
   - achieve an aesthetically pleasing look of the bread
 
-- Among the tools that you can use are:
+- _Among the tools that you can use are_:
   - a regular kitchen knife
   - a razor blade
 
-- The most popular patterns are:
+- _The most popular patterns are_:
   - 3 classic, deep, parallel cuts on top
   - shapes of different grains on top
   - shapes of different leaves on top
@@ -24,6 +24,6 @@ _Here you will find a brief guide to bread scoring, showing you the aim of scori
 ### Example
 _As shown in the first video, you can use kitchen knife to do a few parallel cuts which is the safest and easiest option._
 
--You can, however, opt for more elaborate patter of either grains or leaves, with the help of a razor blade as show in the second video below._
+_You can, however, opt for more elaborate patter of either grains or leaves, with the help of a razor blade as show in the second video below._
 
 _Lastly, If you are brave and confident enough, you can follow the third video presenting how to make a braid pattern with the help of a razor blade._
