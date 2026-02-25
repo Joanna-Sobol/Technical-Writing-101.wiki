@@ -6,13 +6,20 @@
 
 # Different types of bread
 
-Here is my text.
+Here you can find different types of bread based on the rising agent and kneading.
 
-| **Information type** | **Description** |
+Types of bread:
+
+- yeast
+- sourdough not kneaded
+- sourdough kneaded
+
+
+| **Bread type** | **Description** |
  --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+| Yeast | yeast is the rising agent; it generally needs kneading before being placed into a baking pan |
+| Rye/mixed Sourdough | rye/mixed sourdough is the rising agent and needs to be prepared prior to baking and fed daily for 7 days straight at the same time every day; it generally needs no kneading before being placed into a baking pan  |
+| Wheat Sourdough | wheat sourdough is the rising agent and needs to be prepared prior to baking and fed daily for 7 days straight at the same time every day; it generally needs kneading before being placed into a ceramic casserole dish with a lid |
 
 ## Preparation is the key!
 
