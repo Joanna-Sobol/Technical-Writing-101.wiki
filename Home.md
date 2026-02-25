@@ -23,7 +23,8 @@ Welcome to the Technical-Writing-101 wiki!
 [joannastereo@gmail.com](mailto:joannastereo@gmail.com)
 
 
-![Chleb github](https://github.com/user-attachments/assets/5f75e4c9-6a50-4abb-96d0-27847e9805dc)
+
+![chleb github](https://github.com/user-attachments/assets/802e2659-ca74-44ed-a9f8-eb7f6fa30f18)
 
 
 <div align="left"> 
@@ -31,5 +32,4 @@ Welcome to the Technical-Writing-101 wiki!
 		<img src="https://img.youtube.com/vi/OXoWuCh2k6Y/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
-
 
