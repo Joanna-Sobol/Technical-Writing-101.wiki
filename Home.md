@@ -18,8 +18,8 @@ Types of bread:
 | **Bread type** | **Description** |
  --- | ---
 | Yeast | yeast is the rising agent; it generally needs kneading before being placed into a baking pan |
-| Rye/mixed Sourdough | rye/mixed sourdough is the rising agent and needs to be prepared prior to baking and fed daily for 7 days straight at the same time every day; it generally needs no kneading before being placed into a baking pan  |
-| Wheat Sourdough | wheat sourdough is the rising agent and needs to be prepared prior to baking and fed daily for 7 days straight at the same time every day; it generally needs kneading before being placed into a ceramic casserole dish with a lid |
+| Rye/mixed Sourdough | rye/mixed sourdough is the rising agent; it needs to be prepared prior to baking and fed daily for 7 days straight at the same time every day; it generally needs no kneading before being placed into a baking pan  |
+| Wheat Sourdough | wheat sourdough is the rising agent; it needs to be prepared prior to baking and fed daily for 7 days straight at the same time every day; it generally needs kneading before being placed into a ceramic casserole dish with a lid |
 
 ## Preparation is the key!
 
