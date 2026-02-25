@@ -11,8 +11,8 @@ Here you can find different types of bread based on the rising agent and kneadin
 Types of bread:
 
 - yeast
-- sourdough not kneaded
-- sourdough kneaded
+- not kneaded sourdough
+- kneaded sourdough
 
 
 | **Bread type** | **Description** |
@@ -29,7 +29,7 @@ It, unsurprisingly so, differs widely from one bread type to another, based on o
 
 Belów you can find attached a video guide to scoring patterns, varying from the very basic one to those more sophisticated creations.
 
-Welcome to the Technical-Writing-101 wiki!
+If you kneed more guidance or you are unsure of the results, contact me!
 
 
 [joannastereo@gmail.com](mailto:joannastereo@gmail.com)
