@@ -23,9 +23,13 @@ Welcome to the Technical-Writing-101 wiki!
 [joannastereo@gmail.com](mailto:joannastereo@gmail.com)
 
 
+![Chleb github](https://github.com/user-attachments/assets/5f75e4c9-6a50-4abb-96d0-27847e9805dc)
+
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=OXoWuCh2k6Y"> 
 		<img src="https://img.youtube.com/vi/OXoWuCh2k6Y/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
+
+
