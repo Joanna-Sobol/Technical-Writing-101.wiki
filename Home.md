@@ -1,8 +1,10 @@
 # Table of Contents
-1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [Different types of bread](#different-types-of-bread)
+2. [Preparation is the key!](#preparation-is-the-key)
+2. [The art of scoring](#the-art-of-scoring)
 
-# Heading 1
+
+# Different types of bread
 
 Here is my text.
 
@@ -12,9 +14,9 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Heading 2
+## Preparation is the key!
 
-### Heading 3
+### The art of scoring
 
 
 Welcome to the Technical-Writing-101 wiki!
