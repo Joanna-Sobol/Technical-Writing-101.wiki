@@ -23,7 +23,7 @@ Types of bread:
 
 ## Preparation is the key!
 
-It differs widely from one bread type to another, based on one, fundamental criterium: whether the bread is made with yeast or sourdough.
+It, unsurprisingly so, differs widely from one bread type to another, based on one, fundamental criterium: whether the bread is made with yeast or sourdough.
 
 ### The art of scoring
 
