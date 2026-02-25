@@ -27,6 +27,7 @@ It, unsurprisingly so, differs widely from one bread type to another, based on o
 
 ### The art of scoring
 
+Belów you can find attached a video guide to scoring patterns, varying from the very basic one to those more sophisticated creations.
 
 Welcome to the Technical-Writing-101 wiki!
 
