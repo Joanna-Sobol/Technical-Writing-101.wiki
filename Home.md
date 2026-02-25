@@ -17,5 +17,5 @@ Here is my text.
 Welcome to the Technical-Writing-101 wiki!
 
 
-[contact.me](mailto:joannastereo@gmail.com)
+[joannastereo@gmail.com](mailto:joannastereo@gmail.com)
 
