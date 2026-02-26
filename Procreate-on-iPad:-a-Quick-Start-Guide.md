@@ -33,8 +33,8 @@ You need to go to the App Store on your device to make a one time purchase.
      - You can choose a specific, preexisting size of the canvas by clicking on one of the options on the right in the pop-up window. 
      - The options range from square, 4K, A4, photo, paper, comic book or a FacePaint.
    - **Custom canvas**:
-     - Click on the file icon with a plus to add your custom size of the canvas. 
-     - Enter the measurements and click the tick icon to confirm your choice.
+     - Click on the **File Icon with a Plus** to customize the size of your canvas. 
+     - Enter the measurements and click the **Tick Icon** to confirm your choice.
 
 1. You are now ready to edit your project.
 
