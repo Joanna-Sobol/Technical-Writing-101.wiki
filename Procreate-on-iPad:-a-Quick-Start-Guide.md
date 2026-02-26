@@ -18,7 +18,7 @@ Procreate ensures swift and smooth file exporting. The app supports a variety of
 You need to go to the App Store on your device to make a one time purchase.
 
 1. Open your App Store and search for ‘Procreate’.
-1. Click the **Download button** and pay a one-time fee of $12.99.
+1. Click the **Get button** and pay a one-time fee of $12.99.
 1. Once the app has been downloaded successfully, you should be able to see an **Open button** and click it.
 1. You are now ready to start with your first project in Procreate.
 
