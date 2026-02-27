@@ -200,7 +200,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb" width="40%">
+  <img src="https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb" width="50%">
 </p>
 
 
@@ -209,12 +209,12 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf" width="40%">
+  <img src="https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf" width="50%">
 </p>
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0" width="40%">
+  <img src="https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0" width="50%">
 </p>
 
 
@@ -222,19 +222,19 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7d07e818-1427-4e0d-b80e-5695e1d899f4" width="40%">
+  <img src="https://github.com/user-attachments/assets/7d07e818-1427-4e0d-b80e-5695e1d899f4" width="50%">
 </p>
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4db3e982-367a-40a7-856e-7802ad48668f" width="40%">
+  <img src="https://github.com/user-attachments/assets/4db3e982-367a-40a7-856e-7802ad48668f" width="50%">
 </p>
 
 
     - If you tap on **Take a Photo**, the camera in your device will be activated and you will be able to take a picture.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63" width="40%">
+  <img src="https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63" width="50%">
 </p>
  
 
@@ -254,7 +254,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/93d99ada-8a51-4f63-8779-a4b9f727cdc5" width="40%">
+  <img src="https://github.com/user-attachments/assets/93d99ada-8a51-4f63-8779-a4b9f727cdc5" width="50%">
 </p>
 
 
@@ -262,7 +262,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a96cf836-26d5-4332-9648-7befcec815b7" width="40%">
+  <img src="https://github.com/user-attachments/assets/a96cf836-26d5-4332-9648-7befcec815b7" width="50%">
 </p>
 
 
@@ -271,7 +271,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865" width="40%">
+  <img src="https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865" width="50%">
 </p>
 
     - If you want to share your work tap on choose the sharing method and tap on it.
@@ -280,7 +280,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad" width="40%">
+  <img src="https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad" width="50%">
 </p>
 
 
@@ -290,7 +290,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d202c1fc-389c-4c42-83d4-849cd9132b60" width="40%">
+  <img src="https://github.com/user-attachments/assets/d202c1fc-389c-4c42-83d4-849cd9132b60" width="50%">
 </p>
 
 
@@ -298,7 +298,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/59f21240-0d6c-491f-a77f-4b00c05d2c50" width="40%">
+  <img src="https://github.com/user-attachments/assets/59f21240-0d6c-491f-a77f-4b00c05d2c50" width="50%">
 </p>
 
 
@@ -306,7 +306,7 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b297be4f-5f66-4fbe-a921-53f5ca76951e" width="40%">
+  <img src="https://github.com/user-attachments/assets/b297be4f-5f66-4fbe-a921-53f5ca76951e" width="50%">
 </p>
 
 
@@ -314,6 +314,6 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d2a9f121-5140-4aa9-b7b0-bbf82c4a2732" width="40%">
+  <img src="https://github.com/user-attachments/assets/d2a9f121-5140-4aa9-b7b0-bbf82c4a2732" width="50%">
 </p>
 
