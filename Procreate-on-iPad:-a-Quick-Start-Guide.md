@@ -19,16 +19,25 @@ You need to go to the App Store on your device to make a one time purchase.
 
 1. Open your App Store and search for ‘Procreate’.
 
-![MAIN](https://github.com/user-attachments/assets/f6168958-0276-4e3f-9fe3-dc3e38d55b59)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f6168958-0276-4e3f-9fe3-dc3e38d55b59" width="50%">
+</p>
+
 
 1. Click the **Get button** and pay a one-time fee of $12.99.
 
-![IMG_2078](https://github.com/user-attachments/assets/05c3a230-d9bd-4ecc-af8a-1ddb7dbd7c3f)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/05c3a230-d9bd-4ecc-af8a-1ddb7dbd7c3f" width="50%">
+</p>
 
 
 1. Once the app has been downloaded successfully, you should be able to see an **Open button** and click it.
 
-![IMG_2068](https://github.com/user-attachments/assets/37c1fff2-643d-497e-8d95-3c0494a09714)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/37c1fff2-643d-497e-8d95-3c0494a09714" width="50%">
+</p>
 
 
 1. You are now ready to start with your first project in Procreate.
@@ -38,7 +47,9 @@ You need to go to the App Store on your device to make a one time purchase.
 
 1. First, look at the gallery and find **Plus symbol +** in the top right corner.
 
-![IMG_2083](https://github.com/user-attachments/assets/4b671f93-c924-4d39-8ec8-360bc887f213)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4b671f93-c924-4d39-8ec8-360bc887f213" width="50%">
+</p>
 
 
 1. Click on **Plus symbol +** and choose the desired size of your canvas.
@@ -50,10 +61,16 @@ You need to go to the App Store on your device to make a one time purchase.
      - Click on **File Icon with a Plus** to customize the size of your canvas. 
      - Enter the measurements and click **Tick Icon** to confirm your choice.
           
-![IMG_2071](https://github.com/user-attachments/assets/bf9724ba-b753-48eb-9623-6c37a601642d)
 
 
-![IMG_2082](https://github.com/user-attachments/assets/f1ed5dca-aaf9-47ca-9ca0-9f234ce19c5e)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bf9724ba-b753-48eb-9623-6c37a601642d" width="40%">
+</p>
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f1ed5dca-aaf9-47ca-9ca0-9f234ce19c5e" width="40%">
+</p>
 
 
 1. You are now ready to edit your project.
@@ -62,7 +79,10 @@ You need to go to the App Store on your device to make a one time purchase.
 
 ## **Reference: The components of Procreate Main View**
 
-![IMG_2081](https://github.com/user-attachments/assets/5e805945-53ed-41a9-9e87-52725110966a)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e805945-53ed-41a9-9e87-52725110966a" width="50%">
+</p>
 
 
 1. **Canvas** - is the digital workspace where all your creative process of painting and illustrating takes place.
@@ -79,27 +99,41 @@ You need to go to the App Store on your device to make a one time purchase.
 ## **Task 3: How to create layers**
 1. Go to **Layers Panel** in the top right corner and click on its icon.
 
-![IMG_2074](https://github.com/user-attachments/assets/412bf7b2-08b3-4c66-a2f6-6a3fae28b52a)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/412bf7b2-08b3-4c66-a2f6-6a3fae28b52a" width="50%">
+</p>
 
 
 2. Click on **Plus symbol +** to add a new layer on top of the already existing one.
 
-![IMG_2080](https://github.com/user-attachments/assets/f36e4785-4c2a-40ba-9f39-e898f4ceb14d)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f36e4785-4c2a-40ba-9f39-e898f4ceb14d" width="50%">
+</p>
 
-![IMG_2075](https://github.com/user-attachments/assets/9ed3fe05-e17e-4df7-86bb-f29b6922f089)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9ed3fe05-e17e-4df7-86bb-f29b6922f089" width="50%">
+</p>
 
 
 3. You can decide if you like the layer to be visible or invisible just by tapping on **Checkbox** next to the layer’s name. 
 
-![IMG_2079](https://github.com/user-attachments/assets/68c570fd-c4e0-4728-b9ce-d9e611aa5d8a)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/68c570fd-c4e0-4728-b9ce-d9e611aa5d8a" width="50%">
+</p>
+
 
 
 ## **Reference: Types of actions that could be applied to Layers**
 
 If you click on a chosen layer, a window pops up on its left side, showing all the actions you can apply to this specific layer.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5a7abee1-9196-44a4-bd4b-bc2200ea2207" width="50%">
+</p>
 
-![IMG_2076](https://github.com/user-attachments/assets/5a7abee1-9196-44a4-bd4b-bc2200ea2207)
 
 
 1. **Rename** - enables you to give the layer a custom name.
@@ -121,12 +155,19 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 1. Open **Brushes Library** and tap on a selected brush.
 
-![IMG_2121](https://github.com/user-attachments/assets/69f9f6d2-29c0-4220-a554-46ec9dc6cdfe)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/69f9f6d2-29c0-4220-a554-46ec9dc6cdfe" width="50%">
+</p>
+
 
 1. If you need, duplicate the chosen brush in order to save its original setting. 
     - To duplicate the brush, swipe left on a selected brush and tap on **Duplicate Option**.
 
-![IMG_2120](https://github.com/user-attachments/assets/676f1268-05fc-43e1-a17b-890c8ecf95dd)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/676f1268-05fc-43e1-a17b-890c8ecf95dd" width="50%">
+</p>
 
 
 1. Tap on the duplicated brush and choose the setting you want to adjust. The major settings are shown below.
@@ -138,12 +179,15 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
     | **Stroke Path** | It controls essential brush behaviors like spacing, jitter, and fall-off to determine if a stroke is smooth and solid, or broken and textured |
     | **Stabilisation** | acts as a digital stabilizer, smoothing out shaky lines, reducing wobbly, jagged edges, and creating cleaner, more consistent, and professional-looking strokes |
     | **Apple Pencil** | customize how the pencil's physical inputs—pressure, tilt, and barrel roll—interact with brush behavior |
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/510a0c95-8245-4224-95db-9eca8a6547b1" width="50%">
+</p>
+
   
-![IMG_2123](https://github.com/user-attachments/assets/510a0c95-8245-4224-95db-9eca8a6547b1)
-
-
-![IMG_2118](https://github.com/user-attachments/assets/919f0b52-7dfa-4897-abf6-0477064575bc)
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/919f0b52-7dfa-4897-abf6-0477064575bc" width="50%">
+</p>
 
 1. Adjust the selected setting.
 1. Leave **Brushes Library** and you are now ready to resume editing your project.
@@ -154,27 +198,50 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 1. Tap on **Wrench icon** in **Creative Tools Panel**.
 
-![IMG_2117](https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb" width="50%">
+</p>
+
 
 2. Tap on Add and choose the desired option - **Insert a Photo** or  **Insert a File**.
     - If you tap on **Insert a Photo**, you may select it from iPad Photo App
 
-![IMG_2114](https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf)
 
-![IMG_2113](https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf" width="50%">
+</p>
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0" width="50%">
+</p>
+
 
     - If you tap on **Insert a File**, you may select a file from cloud or local files.
 
-![IMG_2116](https://github.com/user-attachments/assets/7d07e818-1427-4e0d-b80e-5695e1d899f4)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7d07e818-1427-4e0d-b80e-5695e1d899f4" width="50%">
+</p>
 
 
-![IMG_2115](https://github.com/user-attachments/assets/4db3e982-367a-40a7-856e-7802ad48668f)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4db3e982-367a-40a7-856e-7802ad48668f" width="50%">
+</p>
 
-    - If you tap on **Take a Photo**, the camera in your device will be activated and you will be able to take a picture. 
 
-![IMG_2112](https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63)
+    - If you tap on **Take a Photo**, the camera in your device will be activated and you will be able to take a picture.
 
-![IMG_2111](https://github.com/user-attachments/assets/02cc6cfa-9ed5-40a2-8b17-4e5a34cb19c5)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63" width="50%">
+</p>
+ 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/02cc6cfa-9ed5-40a2-8b17-4e5a34cb19c5" width="50%">
+</p>
+
 
 
 3. You are now ready to resume your work.
@@ -185,41 +252,68 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 1. Tap on **Wrench Icon** in **Creative Tools Panel**.
 
-![IMG_2117](https://github.com/user-attachments/assets/93d99ada-8a51-4f63-8779-a4b9f727cdc5)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/93d99ada-8a51-4f63-8779-a4b9f727cdc5" width="50%">
+</p>
+
 
 2. Tap on **Share Option** and select the desired format of your project.
 
-![IMG_2109](https://github.com/user-attachments/assets/a96cf836-26d5-4332-9648-7befcec815b7)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a96cf836-26d5-4332-9648-7befcec815b7" width="50%">
+</p>
+
 
 3. You are now presented with two choices.
     - If you only want to save your work, tap on **Save to Files** and select the target location, or tap on **Save Image** to save your work in your device's camera roll. 
 
 
-![IMG_2108](https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865" width="50%">
+</p>
 
     - If you want to share your work tap on choose the sharing method and tap on it.
+
 4. You have successfully saved and/or exported and shared your project.
 
-![IMG_2107](https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad" width="50%">
+</p>
 
 
 ## **Reference: Saving and/or sharing more than one project**
 
 1. To save and/or to share more than one project go to the Gallery.
 
-![IMG_2122](https://github.com/user-attachments/assets/d202c1fc-389c-4c42-83d4-849cd9132b60)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d202c1fc-389c-4c42-83d4-849cd9132b60" width="50%">
+</p>
+
 
 2. Tap on Select Option.
 
-![IMG_2106](https://github.com/user-attachments/assets/59f21240-0d6c-491f-a77f-4b00c05d2c50)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59f21240-0d6c-491f-a77f-4b00c05d2c50" width="50%">
+</p>
+
 
 3. Select all the projects you want to save and/or share.
 
 
-![IMG_2105](https://github.com/user-attachments/assets/b297be4f-5f66-4fbe-a921-53f5ca76951e)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b297be4f-5f66-4fbe-a921-53f5ca76951e" width="50%">
+</p>
 
-4. Tap on Share Option and proceed exactly as described in points **2 and 3 of the section How to save and/or share a finished projec**t.
+
+4. Tap on Share Option and proceed exactly as described in points **2 and 3 of the section How to save and/or share a finished project**.
 
 
-![IMG_2104](https://github.com/user-attachments/assets/d2a9f121-5140-4aa9-b7b0-bbf82c4a2732)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d2a9f121-5140-4aa9-b7b0-bbf82c4a2732" width="50%">
+</p>
 
