@@ -124,12 +124,14 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
     - To duplicate the brush, swipe left on a selected brush and tap on **Duplicate Option**.
 1. Tap on the duplicated brush and choose the setting you want to adjust. The major settings are shown below.
 
-    | **Type of setting** | **Description** |
-    | --- | --- |
+
+   
+    | **Type of setting** | <div align="center">**Description**</div>  |
+    | :---: | --- |
     | **Stroke Path** | It controls essential brush behaviors like spacing, jitter, and fall-off to determine if a stroke is smooth and solid, or broken and textured |
     | **Stabilisation** | acts as a digital stabilizer, smoothing out shaky lines, reducing wobbly, jagged edges, and creating cleaner, more consistent, and professional-looking strokes |
     | **Apple Pencil** | customize how the pencil's physical inputs—pressure, tilt, and barrel roll—interact with brush behavior |
-
+  
 
 1. Adjust the selected setting.
 1. Leave **Brushes Library** and you are now ready to resume editing your project.
