@@ -120,8 +120,15 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 ## **Task 4: How to customize your brushes** 
 
 1. Open **Brushes Library** and tap on a selected brush.
+
+![IMG_2121](https://github.com/user-attachments/assets/69f9f6d2-29c0-4220-a554-46ec9dc6cdfe)
+
 1. If you need, duplicate the chosen brush in order to save its original setting. 
     - To duplicate the brush, swipe left on a selected brush and tap on **Duplicate Option**.
+
+![IMG_2120](https://github.com/user-attachments/assets/676f1268-05fc-43e1-a17b-890c8ecf95dd)
+
+
 1. Tap on the duplicated brush and choose the setting you want to adjust. The major settings are shown below.
 
 
@@ -132,6 +139,11 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
     | **Stabilisation** | acts as a digital stabilizer, smoothing out shaky lines, reducing wobbly, jagged edges, and creating cleaner, more consistent, and professional-looking strokes |
     | **Apple Pencil** | customize how the pencil's physical inputs—pressure, tilt, and barrel roll—interact with brush behavior |
   
+![IMG_2123](https://github.com/user-attachments/assets/510a0c95-8245-4224-95db-9eca8a6547b1)
+
+
+![IMG_2118](https://github.com/user-attachments/assets/919f0b52-7dfa-4897-abf6-0477064575bc)
+
 
 1. Adjust the selected setting.
 1. Leave **Brushes Library** and you are now ready to resume editing your project.
@@ -141,10 +153,30 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 ## **Task 5: How to add photos and files**
 
 1. Tap on **Wrench icon** in **Creative Tools Panel**.
+
+![IMG_2117](https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb)
+
 2. Tap on Add and choose the desired option - **Insert a Photo** or  **Insert a File**.
     - If you tap on **Insert a Photo**, you may select it from iPad Photo App
+
+![IMG_2114](https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf)
+
+![IMG_2113](https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0)
+
     - If you tap on **Insert a File**, you may select a file from cloud or local files.
+
+![IMG_2116](https://github.com/user-attachments/assets/7d07e818-1427-4e0d-b80e-5695e1d899f4)
+
+
+![IMG_2115](https://github.com/user-attachments/assets/4db3e982-367a-40a7-856e-7802ad48668f)
+
     - If you tap on **Take a Photo**, the camera in your device will be activated and you will be able to take a picture. 
+
+![IMG_2112](https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63)
+
+![IMG_2111](https://github.com/user-attachments/assets/02cc6cfa-9ed5-40a2-8b17-4e5a34cb19c5)
+
+
 3. You are now ready to resume your work.
 
 
@@ -152,20 +184,42 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 ## **Task 6: How to save and/or share a finished project**
 
 1. Tap on **Wrench Icon** in **Creative Tools Panel**.
+
+![IMG_2117](https://github.com/user-attachments/assets/93d99ada-8a51-4f63-8779-a4b9f727cdc5)
+
 2. Tap on **Share Option** and select the desired format of your project.
+
+![IMG_2109](https://github.com/user-attachments/assets/a96cf836-26d5-4332-9648-7befcec815b7)
+
 3. You are now presented with two choices.
     - If you only want to save your work, tap on **Save to Files** and select the target location, or tap on **Save Image** to save your work in your device's camera roll. 
+
+
+![IMG_2108](https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865)
+
     - If you want to share your work tap on choose the sharing method and tap on it.
 4. You have successfully saved and/or exported and shared your project.
+
+![IMG_2107](https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad)
 
 
 ## **Reference: Saving and/or sharing more than one project**
 
 1. To save and/or to share more than one project go to the Gallery.
+
+![IMG_2122](https://github.com/user-attachments/assets/d202c1fc-389c-4c42-83d4-849cd9132b60)
+
 2. Tap on Select Option.
+
+![IMG_2106](https://github.com/user-attachments/assets/59f21240-0d6c-491f-a77f-4b00c05d2c50)
+
 3. Select all the projects you want to save and/or share.
+
+
+![IMG_2105](https://github.com/user-attachments/assets/b297be4f-5f66-4fbe-a921-53f5ca76951e)
+
 4. Tap on Share Option and proceed exactly as described in points **2 and 3 of the section How to save and/or share a finished projec**t.
 
 
-
+![IMG_2104](https://github.com/user-attachments/assets/d2a9f121-5140-4aa9-b7b0-bbf82c4a2732)
 
