@@ -198,9 +198,9 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
 
 1. Tap on **Wrench icon** in **Creative Tools Panel**.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb" width="50%">
-</p>
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb" width="50%">
+    </p>
 
 
 2. Tap on **Add** and choose the desired option - **Insert a Photo** or  **Insert a File**.
@@ -252,17 +252,17 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
 1. Tap on **Wrench Icon** in **Creative Tools Panel**.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/93d99ada-8a51-4f63-8779-a4b9f727cdc5" width="50%">
-</p>
+      <p align="center">
+       <img src="https://github.com/user-attachments/assets/93d99ada-8a51-4f63-8779-a4b9f727cdc5" width="50%">
+      </p>
 
 
 2. Tap on **Share Option** and select the desired format of your project.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/a96cf836-26d5-4332-9648-7befcec815b7" width="50%">
-</p>
+      <p align="center">
+       <img src="https://github.com/user-attachments/assets/a96cf836-26d5-4332-9648-7befcec815b7" width="50%">
+      </p>
 
 
 3. You are now presented with two choices.
@@ -289,31 +289,31 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
 1. To save and/or to share more than one project go to the Gallery.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/d202c1fc-389c-4c42-83d4-849cd9132b60" width="50%">
-</p>
+     <p align="center">
+      <img src="https://github.com/user-attachments/assets/d202c1fc-389c-4c42-83d4-849cd9132b60" width="50%">
+     </p>
 
 
 2. Tap on Select Option.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/59f21240-0d6c-491f-a77f-4b00c05d2c50" width="50%">
-</p>
+     <p align="center">
+       <img src="https://github.com/user-attachments/assets/59f21240-0d6c-491f-a77f-4b00c05d2c50" width="50%">
+     </p>
 
 
 3. Select all the projects you want to save and/or share.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/b297be4f-5f66-4fbe-a921-53f5ca76951e" width="50%">
-</p>
-
+     <p align="center">
+       <img src="https://github.com/user-attachments/assets/b297be4f-5f66-4fbe-a921-53f5ca76951e" width="50%">
+     </p>
+ 
 
 4. Tap on Share Option and proceed exactly as described in points **2 and 3 of the section How to save and/or share a finished project**.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/d2a9f121-5140-4aa9-b7b0-bbf82c4a2732" width="50%">
-</p>
+     <p align="center">
+       <img src="https://github.com/user-attachments/assets/d2a9f121-5140-4aa9-b7b0-bbf82c4a2732" width="50%">
+     </p>
 
