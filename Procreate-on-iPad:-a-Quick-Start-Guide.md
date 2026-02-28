@@ -24,7 +24,7 @@ You need to go to the App Store on your device to make a one time purchase.
 </p>
 
 
-1. Click the **Get button** and pay a one-time fee of $12.99.
+1. Tap on the **Get button** and pay a one-time fee of $12.99.
 
 
 <p align="center">
@@ -32,7 +32,7 @@ You need to go to the App Store on your device to make a one time purchase.
 </p>
 
 
-1. Once the app has been downloaded successfully, you should be able to see an **Open button** and click it.
+1. Once the app has been downloaded successfully, you should be able to see an **Open button** and tap on it.
 
 
 <p align="center">
@@ -52,7 +52,7 @@ You need to go to the App Store on your device to make a one time purchase.
 </p>
 
 
-1. Click on **Plus symbol +** and choose the desired size of your canvas.
+1. Tap on **Plus symbol +** and choose the desired size of your canvas.
 
    - **Canvas templates**:
      - You can choose a specific, preexisting size of the canvas by clicking on one of the options on the right in the pop-up window. 
@@ -97,7 +97,7 @@ You need to go to the App Store on your device to make a one time purchase.
 
 
 ## **Task 3: How to create layers**
-1. Go to **Layers Panel** in the top right corner and click on its icon.
+1. Go to **Layers Panel** in the top right corner and tap on its icon.
 
 
 <p align="center">
@@ -128,7 +128,7 @@ You need to go to the App Store on your device to make a one time purchase.
 
 ## **Reference: Types of actions that could be applied to Layers**
 
-If you click on a chosen layer, a window pops up on its left side, showing all the actions you can apply to this specific layer.
+If you tap on a chosen layer, a window pops up on its left side, showing all the actions you can apply to this specific layer.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5a7abee1-9196-44a4-bd4b-bc2200ea2207" width="50%">
@@ -198,49 +198,48 @@ If you click on a chosen layer, a window pops up on its left side, showing all t
 
 1. Tap on **Wrench icon** in **Creative Tools Panel**.
 
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb" width="50%">
 </p>
 
 
-2. Tap on Add and choose the desired option - **Insert a Photo** or  **Insert a File**.
-    - If you tap on **Insert a Photo**, you may select it from iPad Photo App
+2. Tap on **Add** and choose the desired option - **Insert a Photo** or  **Insert a File**.
+    - If you tap on **Insert a Photo**, you may select it from iPad Photo App.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf" width="50%">
-</p>
+        <p align="center">
+          <img src="https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf" width="50%">
+        </p>
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0" width="50%">
-</p>
+        <p align="center">
+          <img src="https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0" width="50%">
+        </p>
 
 
     - If you tap on **Insert a File**, you may select a file from cloud or local files.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7d07e818-1427-4e0d-b80e-5695e1d899f4" width="50%">
-</p>
+        <p align="center">
+          <img src="https://github.com/user-attachments/assets/7d07e818-1427-4e0d-b80e-5695e1d899f4" width="50%">
+        </p>
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4db3e982-367a-40a7-856e-7802ad48668f" width="50%">
-</p>
+        <p align="center">
+          <img src="https://github.com/user-attachments/assets/4db3e982-367a-40a7-856e-7802ad48668f" width="50%">
+        </p>
 
 
     - If you tap on **Take a Photo**, the camera in your device will be activated and you will be able to take a picture.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63" width="50%">
-</p>
+        <p align="center">
+          <img src="https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63" width="50%">
+        </p>
  
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/02cc6cfa-9ed5-40a2-8b17-4e5a34cb19c5" width="30%">
-</p>
+        <p align="center">
+          <img src="https://github.com/user-attachments/assets/02cc6cfa-9ed5-40a2-8b17-4e5a34cb19c5" width="30%">
+        </p>
 
 
 
