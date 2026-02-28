@@ -207,14 +207,14 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
     - If you tap on **Insert a Photo**, you may select it from iPad Photo App.
 
 
-        <p align="center">
-          <img src="https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf" width="50%">
-        </p>
+      <p align="center">
+        <img src="https://github.com/user-attachments/assets/152f925d-c856-4898-b869-99a7873dbedf" width="50%">
+      </p>
 
 
-        <p align="center">
-          <img src="https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0" width="50%">
-        </p>
+      <p align="center">
+        <img src="https://github.com/user-attachments/assets/4e745b97-6175-4449-bea8-04001b1c3be0" width="50%">
+      </p>
 
 
     - If you tap on **Insert a File**, you may select a file from cloud or local files.
@@ -269,18 +269,19 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
     - If you only want to save your work, tap on **Save to Files** and select the target location, or tap on **Save Image** to save your work in your device's camera roll. 
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865" width="50%">
-</p>
+       <p align="center">
+         <img src="https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865" width="50%">
+       </p>
 
     - If you want to share your work tap on choose the sharing method and tap on it.
 
+      <p align="center">
+        <img src="https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad" width="50%">
+      </p>
+
+
 4. You have successfully saved and/or exported and shared your project.
 
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad" width="50%">
-</p>
 
 
 ## **Reference: Saving and/or sharing more than one project**
