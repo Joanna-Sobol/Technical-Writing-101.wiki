@@ -3,41 +3,41 @@
 
 ## **Concept: What is Procreate?**
 
-Procreate is a digital illustration and painting app made exclusively for iOS/iPadOS. It is a professional grade app offering a comprehensive selection of functions intended for a wide range of users, such as graphic designers, artists, as well as art enthusiasts and amateurs. It has a unique, intuitive user interface, operating swiftly and easily with the use of gestures, and is highly optimized for Apple Pencil.  
+Procreate is a digital illustration and painting app made exclusively for iOS/iPadOS. It is a professional grade app offering a comprehensive selection of functions intended for a wide range of users, such as graphic designers, painters, various artists, as well as art enthusiasts and amateurs. It has a unique, intuitive user interface, operating swiftly and easily with the use of gestures, and is highly optimized for Apple Pencil.  
 
 Procreate is, additionally, a highly adaptable app which offers customizable brush sets, extensive selection tools, a multitude of layers, and a wide range of high-resolution canvases.
 
 Thanks to the Apple pencil optimization, Procreate provides you a digital experience with a traditional painting and sketching feel. 
 
-Procreate ensures swift and smooth file exporting. The app supports a variety of formats from images and photos to such as Photoshop PSD format with existing layers.
+Procreate ensures swift and smooth file exporting. The app supports a variety of formats, from images and photos to such as Photoshop PSD format with existing layers.
 
 
 
 ## **Task 1: How to download Procreate on your iPad**
 
-You need to go to the App Store on your device to make a one time purchase.
+To download the app you need to go to the App Store on your device to make a one time purchase.
 
 1. Open your App Store and search for ‘Procreate’.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/f6168958-0276-4e3f-9fe3-dc3e38d55b59" width="50%">
-</p>
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/f6168958-0276-4e3f-9fe3-dc3e38d55b59" width="50%">
+    </p>
 
 
-1. Tap on the **Get button** and pay a one-time fee of $12.99.
+1. To buy the app, tap on the **Get Button** and pay a one-time fee of $12.99.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/05c3a230-d9bd-4ecc-af8a-1ddb7dbd7c3f" width="50%">
-</p>
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/05c3a230-d9bd-4ecc-af8a-1ddb7dbd7c3f" width="50%">
+    </p>
 
 
-1. Once the app has been downloaded successfully, you should be able to see an **Open button** and tap on it.
+1. Once the app has been downloaded successfully, you should be able to see **Open** button. To open the app, tap on it.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/37c1fff2-643d-497e-8d95-3c0494a09714" width="50%">
-</p>
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/37c1fff2-643d-497e-8d95-3c0494a09714" width="50%">
+    </p>
 
 
 1. You are now ready to start with your first project in Procreate.
@@ -45,21 +45,21 @@ You need to go to the App Store on your device to make a one time purchase.
 
 ## **Task 2: How to start your first project in Procreate**
 
-1. First, look at the gallery and find **Plus symbol +** in the top right corner.
+1. In order to start your first, look at the gallery and find **Plus symbol +** in the top right corner.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4b671f93-c924-4d39-8ec8-360bc887f213" width="50%">
 </p>
 
 
-1. Tap on **Plus symbol +** and choose the desired size of your canvas.
+1. To choose a desired size of the canvas, tap on **Plus symbol +**.
 
    - **Canvas templates**:
-     - You can choose a specific, preexisting size of the canvas by clicking on one of the options on the right in the pop-up window. 
+     - YTo choose a specific, preexisting size of the canvas, tap on one of the options on the right, in the pop-up window. 
      - The options range from square, 4K, A4, photo, paper, comic book or a FacePaint.
    - **Custom canvas**:
-     - Click on **File Icon with a Plus** to customize the size of your canvas. 
-     - Enter the measurements and click **Tick Icon** to confirm your choice.
+     - To customize the size of your canvas, tap on **File Icon with a Plus**. 
+     - To use a customized canvas, enter the measurements and tap on **Tick Icon** to confirm your choice.
           
 
 
@@ -97,7 +97,7 @@ You need to go to the App Store on your device to make a one time purchase.
 
 
 ## **Task 3: How to create layers**
-1. Go to **Layers Panel** in the top right corner and tap on its icon.
+1. To create a layer, go to **Layers Panel** in the top right corner and tap on its icon.
 
 
 <p align="center">
@@ -105,7 +105,7 @@ You need to go to the App Store on your device to make a one time purchase.
 </p>
 
 
-2. Click on **Plus symbol +** to add a new layer on top of the already existing one.
+2. To add a new layer, tap on **Plus symbol +** visible above the already existing one.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f36e4785-4c2a-40ba-9f39-e898f4ceb14d" width="50%">
@@ -117,7 +117,7 @@ You need to go to the App Store on your device to make a one time purchase.
 </p>
 
 
-3. You can decide if you like the layer to be visible or invisible just by tapping on **Checkbox** next to the layer’s name. 
+3. By tapping on **Checkbox** next to the layer’s name, you can decide if you like the layer to be visible or invisible.
 
 
 <p align="center">
@@ -126,9 +126,9 @@ You need to go to the App Store on your device to make a one time purchase.
 
 
 
-## **Reference: Types of actions that could be applied to Layers**
+## **Reference: Types of actions that can be applied to Layers**
 
-If you tap on a chosen layer, a window pops up on its left side, showing all the actions you can apply to this specific layer.
+If you tap on a chosen layer, a window pops up on its left side, showing all the actions you can apply to the selected layer.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5a7abee1-9196-44a4-bd4b-bc2200ea2207" width="50%">
@@ -153,24 +153,24 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
 
 ## **Task 4: How to customize your brushes** 
 
-1. Open **Brushes Library** and tap on a selected brush.
+1. To customize a brush, open **Brushes Library** and tap on a selected brush.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/69f9f6d2-29c0-4220-a554-46ec9dc6cdfe" width="40%">
-</p>
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/69f9f6d2-29c0-4220-a554-46ec9dc6cdfe" width="40%">
+    </p>
 
 
-1. If you need, duplicate the chosen brush in order to save its original setting. 
-    - To duplicate the brush, swipe left on a selected brush and tap on **Duplicate Option**.
+1. If you need the original brush settings, duplicate the chosen brush.
+    - To duplicate the brush, swipe left on a selected brush and tap on **Duplicate**.
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/676f1268-05fc-43e1-a17b-890c8ecf95dd" width="40%">
-</p>
+    <p align="center">
+     <img src="https://github.com/user-attachments/assets/676f1268-05fc-43e1-a17b-890c8ecf95dd" width="40%">
+    </p>
 
 
-1. Tap on the duplicated brush and choose the setting you want to adjust. The major settings are shown below.
+1. To choose the setting you want to adjust, tap on the duplicated brush. The most useful settings are shown below.
 
 
    
@@ -180,31 +180,45 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
     | **Stabilisation** | acts as a digital stabilizer, smoothing out shaky lines, reducing wobbly, jagged edges, and creating cleaner, more consistent, and professional-looking strokes |
     | **Apple Pencil** | customize how the pencil's physical inputs—pressure, tilt, and barrel roll—interact with brush behavior |
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/510a0c95-8245-4224-95db-9eca8a6547b1" width="40%">
-</p>
+    
+
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/510a0c95-8245-4224-95db-9eca8a6547b1" width="40%">
+    </p>
 
   
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/919f0b52-7dfa-4897-abf6-0477064575bc" width="40%">
-</p>
+
+    <p align="center">
+     <img src="https://github.com/user-attachments/assets/919f0b52-7dfa-4897-abf6-0477064575bc" width="40%">
+    </p>
+
 
 1. Adjust the selected setting.
+1. To save changes, tap on the **Tick Icon**.
+
+
+
+    <p align="center">
+      <img src="https://github.com/user-attachments/assets/fe008cc5-eb0f-439a-95ff-7b85454831ff" width="50%">
+    </p>
+
+
+
 1. Leave **Brushes Library** and you are now ready to resume editing your project.
 
 
 
 ## **Task 5: How to add photos and files**
 
-1. Tap on **Wrench icon** in **Creative Tools Panel**.
+1. To add a photo or a file, tap on **Wrench Icon** in **Creative Tools Panel**.
 
     <p align="center">
       <img src="https://github.com/user-attachments/assets/8ce4bfbe-2264-4cb6-9288-d0c0a8dbe7cb" width="50%">
     </p>
 
 
-2. Tap on **Add** and choose the desired option - **Insert a Photo** or  **Insert a File**.
-    - If you tap on **Insert a Photo**, you may select it from iPad Photo App.
+2. To choose a desired option, tap on **Add** and select **Insert a Photo** or **Insert a File**.
+    - If you tap on **Insert a Photo**, you can select it from iPad Photo App.
 
 
       <p align="center">
@@ -217,7 +231,7 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
       </p>
 
 
-    - If you tap on **Insert a File**, you may select a file from cloud or local files.
+    - If you tap on **Insert a File**, you can select a file from cloud or local files on your device.
 
 
         <p align="center">
@@ -230,7 +244,7 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
         </p>
 
 
-    - If you tap on **Take a Photo**, the camera in your device will be activated and you will be able to take a picture.
+    - If you tap on **Take a Photo**, the camera in your device gets activated and you are able to take a picture.
 
         <p align="center">
           <img src="https://github.com/user-attachments/assets/7ae08c40-82df-456c-9609-3daf3c952a63" width="50%">
@@ -249,7 +263,7 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
 
 ## **Task 6: How to save and/or share a finished project**
 
-1. Tap on **Wrench Icon** in **Creative Tools Panel**.
+1. To share and/or save your finished project, tap on **Wrench Icon** in **Creative Tools Panel**.
 
 
       <p align="center">
@@ -257,7 +271,7 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
       </p>
 
 
-2. Tap on **Share Option** and select the desired format of your project.
+2. To select the desired format of your project, tap on **Share** option.
 
 
       <p align="center">
@@ -266,27 +280,26 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
 
 
 3. You are now presented with two choices.
-    - If you only want to save your work, tap on **Save to Files** and select the target location, or tap on **Save Image** to save your work in your device's camera roll. 
+    - If you want to only save your work, tap either on **Save to Files** and select the target location on your device or tap on **Save Image** to save your work in your device's camera roll. 
 
 
        <p align="center">
          <img src="https://github.com/user-attachments/assets/fb096522-834b-4de3-a409-30f2248e4865" width="50%">
        </p>
 
-    - If you want to share your work tap on choose the sharing method and tap on it.
-
+    - If you want to only share your work, tap on one of the sharing methods.
       <p align="center">
         <img src="https://github.com/user-attachments/assets/dc61c203-da29-41c4-9196-c2372de6e5ad" width="50%">
       </p>
 
 
-4. You have successfully saved and/or exported and shared your project.
+4. You have successfully saved and/or shared your project.
 
 
 
 ## **Reference: Saving and/or sharing more than one project**
 
-1. To save and/or to share more than one project go to the Gallery.
+1. To save and/or to share more than one project, go to the **Gallery**.
 
 
      <p align="center">
@@ -294,7 +307,7 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
      </p>
 
 
-2. Tap on Select Option.
+2. Tap on **Select** option.
 
 
      <p align="center">
@@ -310,7 +323,7 @@ If you tap on a chosen layer, a window pops up on its left side, showing all the
      </p>
  
 
-4. Tap on Share Option and proceed exactly as described in points **2 and 3 of the section How to save and/or share a finished project**.
+4. Tap on **Share** option and proceed exactly as described in points **2 and 3** of the section **How to save and/or share a finished project**.
 
 
      <p align="center">
